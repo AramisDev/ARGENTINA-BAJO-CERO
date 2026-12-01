@@ -18,6 +18,9 @@ public class RotationCamera : MonoBehaviour
 
     void Start()
     {
+
+        Cursor.lockState = CursorLockMode.Locked;
+
         cameraTarget = GetComponent<Transform>();
         if (virtualCamera != null)
         {
